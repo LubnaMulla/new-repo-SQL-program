@@ -30,7 +30,7 @@ CASE
 END as float_txt
 FROM float01001;
 
--- Query example2 Using the CASE() function and checking if the length of the stated float value is greater than, or less than, or equal to 4.
+-- Query1 example2 Using the CASE() function and checking if the length of the stated float value is greater than, or less than, or equal to 4.
 SELECT float_val,
 CASE
     WHEN LENGTH(float_val) > 4 THEN "The length is greater than 4"
